@@ -1,0 +1,66 @@
+[flavor]
+dark = "catppuccin-mocha"
+
+[mode]
+normal_main = { fg = "#030205", bg = "#9F67DE", bold = true }
+normal_alt  = { fg = "#B39AE6", bg = "#362952" }
+
+select_main = { fg = "#FFFFFF", bg = "#58419E", bold = true }
+select_alt  = { fg = "#B39AE6", bg = "#362952" }
+
+unset_main  = { fg = "#FFFFFF", bg = "#302062", bold = true }
+unset_alt   = { fg = "#B39AE6", bg = "#362952" }
+
+[tabs]
+active   = { fg = "#030205", bg = "#9F67DE", bold = true }
+inactive = { fg = "#B39AE6", bg = "#362952" }
+
+[indicator]
+current = { fg = "#030205", bg = "#9F67DE" }
+parent  = { fg = "#FFFFFF", bg = "#58419E" }
+preview = { fg = "#9F67DE", underline = true }
+
+[mgr]
+marker_selected = { fg = "#FFFFFF", bg = "#9F67DE" }
+marker_marked   = { fg = "#FFFFFF", bg = "#58419E" }
+count_selected  = { fg = "#FFFFFF", bg = "#58419E" }
+
+cwd             = { fg = "#9F67DE", bold = true }
+hovered         = { fg = "#FFFFFF", bg = "#362952", bold = true }
+preview_hovered = { fg = "#FFFFFF", bg = "#362952", bold = true }
+
+find_keyword  = { fg = "#58419E", bold = true }
+find_position = { fg = "#B39AE6", bg = "#302062", bold = true }
+
+border_style = { fg = "#58419E" }
+
+[status]
+separator_open  = ""
+separator_close = ""
+perm_type       = { fg = "#9F67DE" }
+
+[filetype]
+prepend_rules = [
+  { url = "*/", fg = "#B39AE6" },
+]
+
+[icon]
+prepend_dirs = [
+  { name = ".config",     text = "", fg = "#9F67DE" },
+  { name = ".git",        text = "", fg = "#9F67DE" },
+  { name = ".github",     text = "", fg = "#9F67DE" },
+  { name = ".npm",        text = "", fg = "#9F67DE" },
+  { name = "Desktop",     text = "", fg = "#9F67DE" },
+  { name = "Development", text = "", fg = "#9F67DE" },
+  { name = "Documents",   text = "", fg = "#9F67DE" },
+  { name = "Downloads",   text = "", fg = "#9F67DE" },
+  { name = "Library",     text = "", fg = "#9F67DE" },
+  { name = "Movies",      text = "", fg = "#9F67DE" },
+  { name = "Music",       text = "", fg = "#9F67DE" },
+  { name = "Pictures",    text = "", fg = "#9F67DE" },
+  { name = "Public",      text = "", fg = "#9F67DE" },
+  { name = "Videos",      text = "", fg = "#9F67DE" },
+]
+prepend_conds = [
+  { if = "dir", text = "", fg = "#9F67DE" },
+]
